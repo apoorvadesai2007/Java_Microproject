@@ -1,0 +1,17 @@
+SAMPLE CONSOLE SESSION
+
+Enter your choice: 1
+Enter USN: 2BL25CS022
+Enter student name: Apoorva R Desai
+Enter semester (1-8): 3
+Enter CGPA (0.0-10.0): 8.7
+Student record added successfully.
+
+Enter your choice: 2
+USN             NAME                      SEMESTER   CGPA
+--------------------------------------------------------------
+2BL25CS022      Apoorva R Desai           3          8.70
+
+ERROR CASE
+Enter semester (1-8): 9
+Could not add record: Semester must be between 1 and 8.
