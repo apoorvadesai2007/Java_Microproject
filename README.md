@@ -6,10 +6,9 @@
 
 ## Team details
 
-| Roll No. | Name | USN | GitHub username |
+| Roll No. | Team member name | USN | GitHub username |
 |---|---|---|---|
 | 22 | Apoorva R Desai | 2BL25CS022 | @apoorvadesai2007 |
-| TODO | Add teammate name if applicable | TODO | TODO |
 
 ## Problem statement
 
@@ -84,4 +83,4 @@ Pull before beginning work, make a meaningful change, then stage, commit, and pu
 - Implement menu-driven student record operations
 - Add report and sample output
 
-**Before submission:** Add teammate details if applicable, add the instructor and teammate as collaborators, and verify the program and report. The existing repository name is Java_Microproject; confirm with your instructor whether the required team-number naming format must also be followed.
+**Before submission:** If you are working in a team, add each teammate as a separate row in the team details table, include their USN and GitHub username, and invite them and the instructor as repository collaborators. Verify the program and report. The existing repository name is Java_Microproject; confirm with your instructor whether the required team-number naming format must also be followed.
